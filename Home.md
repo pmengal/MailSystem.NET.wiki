@@ -1,3 +1,11 @@
+# How to install
+
+## From NuGet
+
+```powershell
+    Install-Package MailSystem.Net-trunk
+```
+
 # Using with examples
 
 ## Get emails with POP3
